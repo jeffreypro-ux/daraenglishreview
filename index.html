@@ -881,6 +881,46 @@ const LESSONS = [
       { h: "课后作业", type: "homework", text: "1) 用五官法写一段 1 分钟『我最欣赏的人』(身边真人版),开头结尾各一个副词;2) 准备『他怎么处理问题』的深层叙事版;3) HelloTalk 尝试自然过渡到一次语音聊天;4) 抽空去一次英语角。" },
     ]
   },
+  {
+    id: 14,
+    date: "2026-11-27",
+    title: "第 14 课:复习 + 英语角实战 + relationship 综合表达",
+    subtitle: "Mike 老师 · 英语口语提升",
+    summary: "全程复习课:用聊天方式复习疑问句(先铺垫再提问、不问客套话);Mike 和 Dara 各自分享第一次英语角实战(紧张、破冰、环境选择);relationship 话题三问(感情/平衡/父母)并融合成带情绪起伏的综合演讲;最后 Mike 请 Dara 内测自己的英语学习软件并收集语音识别反馈。",
+    tags: ["复习课", "英语角实战", "relationship", "综合演讲", "产品内测"],
+    sections: [
+      { h: "一、复习:疑问句与提问技巧", type: "list", items: [
+        "两大疑问句体系:特殊疑问句(5W1H + how 家族)和一般疑问句(含情态动词 should / would / will / shall / can)。",
+        "以聊天方式实战:What\'s the weather like in your city? / What\'s your plan for the weekend? / What do you learn this week?",
+        "提问技巧 ①:<b>先铺垫再提问</b>——问 How long have you played basketball? 前先赞美认可,否则显得不礼貌。",
+        "提问技巧 ②:不问客套话,问真实想法——英语不熟练时恰恰只能说真心话,这反而是优势。",
+      ]},
+
+      { h: "二、英语角实战分享(Mike + Dara)", type: "list", items: [
+        "Mike 的第一次英语角:紧张(nervous / stressed / pressure)、没共同话题、穿搭太休闲;观察发现工程师比雅思老师更像 <span class=\'en\'>gentleman</span>(谈吐得体),雅思老师像朋友。",
+        "破冰技巧:前面有人只说几句话→心里 thank God,反而放松;开口后把每个人提到的兴趣点 <span class=\'en\'>match</span> 起来;被问年龄、被夸英语好;迟到被罚展示 rap——<b>要 confident,别人就会尊重你</b>。",
+        "Dara 的英语角:外国人多(韩国、孟加拉、台湾、法国老板)但组织者没经验、没有话题、DJ 太吵,尴尬(embarrassed)地提前回家——结论:环境很重要,换群。",
+        "经验总结:一个月去一次够了;清吧/咖啡店式安静环境优于酒吧式嘈杂环境;主持人(host)控场能力决定体验。",
+        "彩蛋:Mike 自学英语故事——NBA 集锦、说唱、电商转外贸,英语帮他跳槽加薪。",
+      ]},
+
+      { h: "三、relationship 三问 + 综合演讲", type: "list", items: [
+        "Q1 感情中最重要的:<span class=\'en\'>I think caring about each other\'s thoughts is important. We should help each other, especially when we have trouble. But we should also be ourselves. Anyway, caring more and respecting each other keeps us together for a long time.</span>(and / but / so 结构)",
+        "Q2 平衡工作与生活:<span class=\'en\'>I would do my job first, and at night I do the things I like. When the work is urgent, I finish it first. So I always do the most important thing first, and then I enjoy my life.</span>(urgent 紧急的)",
+        "Q3 想到父母担心什么:<span class=\'en\'>They are getting older and older, maybe having some disease and feeling a little lonely. We should call them and buy things for them, but honestly we also have a communication gap. We just do what we can.</span>(communication gap 代沟;disease 疾病;lonely 孤独)",
+        "综合演讲三方向融合:感情(投入情绪)→ 父母(平稳深情)→ 个人生活(积极展望),收尾 <span class=\'en\'>That\'s what I learned from this experience.</span>",
+        "要求:加副词(honestly / actually / especially)、三个方向用三种情绪层次、别为了说而说。",
+      ]},
+
+      { h: "四、软件内测反馈(老师的学习产品)", type: "list", items: [
+        "Dara 反馈:语音识别把 <span class=\'en\'>we supply sofas</span> 误识别为 supply surface,卡住无法进入下一题。",
+        "Mike 说明:语义判定支持同义表达(说 sell sofas 也能过);文字输入是不方便说话时的备选;发音评分引擎开发成本高,已列入修复。",
+        "商业模式设想:输入(听力/阅读素材)免费,开口输出付费;AI 小宠物按学习数据陪聊引导。",
+      ]},
+
+      { h: "课后作业", type: "homework", text: "1) 完整体验老师软件的三个课程,记录好的和不好的地方;2) relationship 综合演讲再练两遍,带情绪层次;3) 换一个英语角/语伴继续实战。" },
+    ]
+  },
 // ★★★ 新课程粘贴在这一行的上方 ★★★
 ];
 
@@ -1130,6 +1170,19 @@ const WORDS = [
   { w:"luckily", p:"/ˈlʌkɪli/", m:"adv. 幸运地", e:"Luckily, I met a good teacher.", c:"幸运的是,我遇到一位好老师。" },
   { w:"however", p:"/haʊˈevə(r)/", m:"adv. 然而(句中转折,比 but 更书面)", e:"He looks thin. However, he is full of energy.", c:"他看着瘦,然而精力很充沛。" },
   { w:"step by step", p:"/step baɪ step/", m:"phr. 逐步地;一步一步", e:"He told us how to do it step by step.", c:"他一步一步告诉我们怎么做。" },
+  { w:"purpose", p:"/ˈpɜːpəs/", m:"n. 目的(What's the purpose of...? ……的目的是什么)", e:"What's your purpose of learning English?", c:"你学英语的目的是什么?" },
+  { w:"balance", p:"/ˈbæləns/", m:"v./n. 平衡(work-life balance 工作生活平衡)", e:"How do you balance work and personal life?", c:"你如何平衡工作和个人生活?" },
+  { w:"outfit", p:"/ˈaʊtfɪt/", m:"n. 穿搭;装束", e:"My outfit was totally different from theirs.", c:"我的穿搭和他们完全不同。" },
+  { w:"pressure", p:"/ˈpreʃə/", m:"n. 压力(stressed 感到有压力的)", e:"I felt nervous and under pressure at the English corner.", c:"英语角上我感到紧张、有压力。" },
+  { w:"gentleman", p:"/ˈdʒentlmən/", m:"n. 绅士;谈吐得体的人", e:"The engineer speaks like a gentleman.", c:"那位工程师说话像位绅士。" },
+  { w:"compliment", p:"/ˈkɒmplɪmənt/", m:"n. 赞美;恭维", e:"A compliment from the same sex is more powerful.", c:"来自同性的赞美更有含金量。" },
+  { w:"match", p:"/mætʃ/", m:"v. 匹配;把……联系起来", e:"I mentioned what they were interested in, so we could match it.", c:"我提到他们感兴趣的事,这样就能聊到一起。" },
+  { w:"host", p:"/həʊst/", m:"n. 主持人;东道主", e:"The host asked me to show a rap because I was late.", c:"主持人因为我迟到让我表演一段说唱。" },
+  { w:"embarrassed", p:"/ɪmˈbærəst/", m:"adj. 尴尬的", e:"I felt a little embarrassed at the English corner.", c:"英语角上我有点尴尬。" },
+  { w:"communication gap", p:"/kəˌmjuːnɪˈkeɪʃn ɡæp/", m:"n. 沟通代沟", e:"Honestly, we have a communication gap with our parents.", c:"说实话,我们和父母之间有代沟。" },
+  { w:"disease", p:"/dɪˈziːz/", m:"n. 疾病", e:"As parents get older, they may have some disease.", c:"父母年纪大了,可能会有些疾病。" },
+  { w:"lonely", p:"/ˈləʊnli/", m:"adj. 孤独的;寂寞的", e:"They may feel a little lonely.", c:"他们可能会感到有点孤独。" },
+  { w:"urgent", p:"/ˈɜːdʒənt/", m:"adj. 紧急的", e:"When the work is urgent, I finish it first.", c:"工作紧急时,我会先完成它。" },
 // ★★★ 新单词粘贴在这一行的上方 ★★★
 ];
 
@@ -1149,6 +1202,7 @@ const ESSAYS = [
   { lesson: "第 12 课", title: "欢乐谷之夜:Describe an enjoyable evening", en: "One of my enjoyable evenings is that I went to Shanghai Happy Valley with my five colleagues. We played so many entertainment projects like roller coasters, pirate ships and merry-go-rounds. We took pictures and watched evening performances. Honestly, I\'m scared of roller coasters, but encouraged by my colleagues, I tried it and felt so excited. If you ask me why I enjoyed that evening: first, we are familiar with each other, so we played relaxedly; secondly, we avoided the peak season, so there weren\'t many people and we could play more projects. Anyway, I think it was a wonderful evening.", cn: "四要素齐全 + honestly 细节 + anyway 救场收尾。" },
   { lesson: "第 13 课", title: "欣赏的人(身边真人版)", en: "Actually, one of the people I admire is my manager. When I first saw him, he was thin and didn\'t look powerful. However, when I worked with him, I found he really had his own opinions and practiced them deeply. Obviously, he keeps doing things no matter what the result is. To be honest, I really admire him.", cn: "开头副词 + 外观转折到性格 + 结尾副词,描述人的完整范式。" },
   { lesson: "第 13 课", title: "他怎么处理一个问题(深层叙事)", en: "One of my admired people is my manager. When we had a problem, we just didn\'t know how to solve it. However, my manager held a meeting and told us how to do it step by step. At last we solved the problem. It made me realize that we should think about the situation first, then the steps, and go forward step by step.", cn: "背景 → 处理 → 情绪变化 → 意义,叙事四步范本。" },
+  { lesson: "第 14 课", title: "综合演讲:感情、父母与生活", en: "When I think of the past few years of my life, first, in a relationship, we should care about each other\'s thoughts and help each other, especially when we have trouble. We can talk and solve the problem together so that we can keep going for a long time. Second, about my parents — they are getting older and older. They may have some disease or feel a little lonely, so we can do something like calling them or buying things for them. Honestly, we also have a communication gap, but we just do what we can. Third, about work and life, we should work hard and then enjoy our life, and relax ourselves on the weekend. That\'s what I learned from this experience.", cn: "三方向融合演讲:感情(情绪)→父母(平稳)→生活(展望),收尾用 That\'s what I learned from..." },
 ];
 
 /* ================= 工具函数 ================= */
